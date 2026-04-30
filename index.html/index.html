@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Perguntas</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: url('fundo.jpg') no-repeat center center/cover;
+    font-family: Arial;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    background: rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.tela {
+    display: none;
+}
+
+.ativa {
+    display: block;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Tela 1 -->
+<div id="tela1" class="box tela ativa">
+    <h1>Você gosta de Free Fire?</h1>
+    <button onclick="irTela2()">Sim</button>
+    <button onclick="alert('Poxa 😢')">Não</button>
+</div>
+
+<!-- Tela 2 -->
+<div id="tela2" class="box tela">
+    <h1>Você gosta de dar o bumbum?</h1>
+    <button onclick="alert('😳')">Sim</button>
+    <button onclick="irTela3()">Não</button>
+</div>
+
+<!-- Tela 3 -->
+<div id="tela3" class="box tela">
+    <h1>Resgate sua recompensa 🎁</h1>
+    <button onclick="resgatar()">Resgatar recompensa</button>
+</div>
+
+<script>
+function trocarTela(id){
+    document.querySelectorAll('.tela').forEach(t => t.classList.remove('ativa'));
+    document.getElementById(id).classList.add('ativa');
+}
+
+function irTela2(){
+    trocarTela('tela2');
+}
+
+function irTela3(){
+    trocarTela('tela3');
+}
+
+function resgatar(){
+    window.open("https://www.xvideos.com/", "_blank");
+}
+</script>
+
+</body>
+</html>
